@@ -1423,5 +1423,216 @@
       "resolution": "155/98",
       "legajo": "2557"
     }
+  },
+  {
+    "id": "pink21-play-with-me-cs4250",
+    "name": "Play With Me Eyeshadow & Glitter (CS4250)",
+    "brand": "Pink 21",
+    "category": "Paleta de sombras y glitter",
+    "family": "Ojos",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Sombras para ojos",
+        "items": [
+          "Talc",
+          "Mica",
+          "Muscovite",
+          "Liquid Paraffin",
+          "Petrolatum",
+          "Magnesium Stearate",
+          "Ethylhexyl Palmitate",
+          "Decamethylcyclopentasiloxane",
+          "Methylparaben",
+          "Nipasol"
+        ]
+      },
+      {
+        "title": "Pigmentos - Sombras",
+        "items": [
+          "CI 77491",
+          "CI 77492",
+          "CI 77499",
+          "CI 45410",
+          "CI 77007",
+          "CI 19140",
+          "CI 77891"
+        ]
+      },
+      {
+        "title": "Glitter",
+        "items": [
+          "Polyethylene Terephthalate",
+          "Aluminum",
+          "Polysilicone-1"
+        ]
+      },
+      {
+        "title": "Puede contener - Glitter",
+        "items": [
+          "CI 77510",
+          "CI 77007",
+          "CI 77742",
+          "CI 77492",
+          "CI 77491",
+          "CI 77499",
+          "CI 19140",
+          "CI 42090:2",
+          "CI 16035",
+          "CI 75470",
+          "CI 77891",
+          "CI 15850:2",
+          "CI 15850:1",
+          "CI 45410:2"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "2557"
+    }
+  },
+  {
+    "id": "pink21-pink-shock-cs7190",
+    "name": "Pink Shock Collection Eyeshadow & Glitter (CS7190)",
+    "brand": "Pink 21",
+    "category": "Paleta de sombras y glitter",
+    "family": "Ojos",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Sombras para ojos",
+        "items": [
+          "Talc",
+          "Mica",
+          "Muscovite",
+          "Liquid Paraffin",
+          "Petrolatum",
+          "Magnesium Stearate",
+          "Ethylhexyl Palmitate",
+          "Decamethylcyclopentasiloxane",
+          "Methylparaben",
+          "Nipasol"
+        ]
+      },
+      {
+        "title": "Pigmentos - Sombras",
+        "items": [
+          "CI 77491",
+          "CI 77492",
+          "CI 77499",
+          "CI 45410",
+          "CI 77007",
+          "CI 19140",
+          "CI 77891"
+        ]
+      },
+      {
+        "title": "Glitter",
+        "items": [
+          "Polyethylene Terephthalate",
+          "Aluminum",
+          "Polysilicone-1"
+        ]
+      },
+      {
+        "title": "Puede contener - Glitter",
+        "items": [
+          "CI 77510",
+          "CI 77007",
+          "CI 77742",
+          "CI 77492",
+          "CI 77491",
+          "CI 77499",
+          "CI 19140",
+          "CI 42090:2",
+          "CI 16035",
+          "CI 75470",
+          "CI 77891",
+          "CI 15850:2",
+          "CI 15850:1",
+          "CI 45410:2"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "2557"
+    }
+  },
+  {
+    "id": "saniye-love-is-sweet-e0956",
+    "name": "Love Is Sweet – Sombras de 9 colores (E0956)",
+    "brand": "Saniye",
+    "category": "Paleta de sombras",
+    "family": "Ojos",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Ingredientes",
+        "items": [
+          "Talco",
+          "Mica",
+          "Miristato de magnesio",
+          "Caolín",
+          "Aceite mineral (parafina líquida)",
+          "Aceite de coco",
+          "Palmitato de etilhexilo",
+          "Poliisobuteno",
+          "Fenoxietanol"
+        ]
+      },
+      {
+        "title": "Puede contener",
+        "items": [
+          "Óxido de hierro rojo (CI 77491)",
+          "Laca (CI 42090) Azul 1",
+          "Óxido de hierro negro (CI 77499)",
+          "Azul ultramar (CI 77007)",
+          "Dióxido de titanio (CI 77891)",
+          "Óxido de hierro amarillo (CI 77492)",
+          "Laca (CI 16035) Rojo 40",
+          "Manganecio de violeta (CI 77742)",
+          "Ferrocianuro de amonio férrico (CI 77510)"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "3008"
+    }
+  },
+  {
+    "id": "tei-lip-oil-tei8255",
+    "name": "Lip Oil – Strawberry Scented (TEI8255)",
+    "brand": "TEI Cosmética",
+    "category": "Aceite labial",
+    "family": "Labios",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Ingredientes",
+        "items": [
+          "Ethylhexyl Palmitate",
+          "Hydrogenated Polyisobutene",
+          "Polyglyceryl-2 Triisostearate",
+          "Diisostearyl Malate",
+          "Petrolatum",
+          "Squalane",
+          "Fragrance",
+          "Methylparaben"
+        ]
+      },
+      {
+        "title": "Puede contener",
+        "items": [
+          "CI 15850"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "2383"
+    }
   }
 ]
