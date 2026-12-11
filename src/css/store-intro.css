@@ -1,0 +1,49 @@
+.store-intro {
+  display: grid;
+  place-items: center;
+  padding: clamp(32px, 7vw, 88px) 20px;
+  scroll-margin-top: 72px;
+  background: linear-gradient(115deg, #ffcc55, #f7b7d2 48%, #c8aaff);
+}
+
+.store-intro__link {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 32px);
+  padding: 14px clamp(16px, 4vw, 36px);
+  border: 2px solid #191919;
+  border-radius: 14px;
+  background: #fff5e3;
+  box-shadow: 5px 5px 0 #191919;
+  color: #191919;
+  font-family: "Evil Empire", Arial, sans-serif;
+  font-size: clamp(1.35rem, 4vw, 3rem);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.store-intro__link span {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 1.5em;
+  height: 1.5em;
+  border-radius: 50%;
+  background: #191919;
+  color: #fff5e3;
+  font-family: Arial, sans-serif;
+}
+
+.store-intro__link:hover {
+  background: #fff;
+  box-shadow: 8px 8px 0 #191919;
+}
+
+.store-intro__link:focus-visible {
+  outline: 3px solid #191919;
+  outline-offset: 6px;
+}
+
+.products.products--mini-glam {
+  padding-top: 0;
+}
