@@ -82,7 +82,7 @@
   },
   {
     "id": "pink21-lip-gloss",
-    "name": "Lip Gloss",
+    "name": "Fluffy Lips Lip Gloss (CS4477)",
     "brand": "Pink 21",
     "category": "Brillo labial",
     "family": "Labios",
@@ -165,7 +165,7 @@
   },
   {
     "id": "tei-polvo-de-hadas",
-    "name": "Polvo de Hadas",
+    "name": "Polvo de Hadas Sparkle (TEI8075)",
     "brand": "TEI",
     "category": "Highlight Powder",
     "family": "Rostro",
@@ -195,7 +195,7 @@
     ],
     "anmat": {
       "resolution": "155/98",
-      "legajo": "2383"
+      "legajo": "CO-3152"
     }
   },
   {
@@ -1633,6 +1633,77 @@
     "anmat": {
       "resolution": "155/98",
       "legajo": "2383"
+    }
+  },
+  {
+    "id": "pink21-mini-lip-oil-cs6595",
+    "name": "Mini Lip Oil (CS6595)",
+    "brand": "Pink 21",
+    "category": "Aceite labial",
+    "family": "Labios",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Ingredientes",
+        "items": [
+          "Mineral Oil",
+          "Ethylhexyl Palmitate",
+          "Polybutene",
+          "Butylene/Ethylene/Styrene Copolymer"
+        ]
+      },
+      {
+        "title": "Pigmentos",
+        "items": [
+          "CI 17200",
+          "CI 19140",
+          "CI 42090",
+          "CI 45410"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "2557"
+    }
+  },
+  {
+    "id": "4angels-rubor-liquido-ar1162",
+    "name": "Rubor líquido (AR1162)",
+    "brand": "4 Angels",
+    "category": "Rubor líquido",
+    "family": "Rostro",
+    "status": "current",
+    "groups": [
+      {
+        "title": "Ingredientes",
+        "items": [
+          "Aqua",
+          "Ethylhexyl Palmitate",
+          "Isododecane",
+          "Sorbitan Oleate",
+          "Glycerin",
+          "Beeswax",
+          "Aluminum Distearate",
+          "Phenoxyethanol",
+          "Ethylhexylglycerin"
+        ]
+      },
+      {
+        "title": "Puede contener",
+        "items": [
+          "CI 15850",
+          "CI 45410",
+          "CI 77491",
+          "CI 77492",
+          "CI 77499",
+          "CI 77891"
+        ]
+      }
+    ],
+    "anmat": {
+      "resolution": "155/98",
+      "legajo": "2557"
     }
   }
 ]
